@@ -1,0 +1,20 @@
+.container {
+  min-height: 650px;
+  justify-content: space-between;
+  position: relative;
+}
+
+.text {
+  width: 270px;
+  text-align: right;
+  align-self: end;
+}
+
+.bgLogo {
+  position: absolute;
+  top: 265px;
+  left: 0;
+  width: 516px;
+  opacity: .1;
+  filter: blur(6px);
+}

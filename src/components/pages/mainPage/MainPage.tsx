@@ -1,10 +1,25 @@
 import React, { FC } from 'react';
-import { MainSection } from '../../sections/mainSection/MainSection';
+import {
+  AboutSection,
+  CountersSection,
+  MainSection,
+  OfferSection,
+  ServicesSection,
+  PartnersSection,
+  ContactsSection
+} from '../../sections';
 
-export const MainPage: FC = (props) => {
+export const MainPage: FC = () => {
   return (
     <>
       <MainSection />
+      <OfferSection />
+      <CountersSection />
+      <ServicesSection />
+      <AboutSection />
+
+      <PartnersSection />
+      <ContactsSection />
     </>
   );
 }

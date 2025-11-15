@@ -1,0 +1,12 @@
+.container {
+  margin: 75px auto 0;
+  display: flex;
+  justify-content: center;
+  & > div:not(:last-child) {
+    margin-right: 92px;
+  }
+}
+
+.sectionContainer {
+  margin: 0 auto;
+}

@@ -1,6 +1,6 @@
 import React, { FC } from 'react';
 import s from './Navbar.module.scss';
-import { navLinkConfig } from '../../../configs/navLinkConfig';
+import { navLinkConfig } from '../../../configs';
 import { NavLink } from 'react-router';
 
 export const Navbar: FC = () => {

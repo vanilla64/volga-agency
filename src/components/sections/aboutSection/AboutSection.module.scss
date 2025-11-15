@@ -1,0 +1,32 @@
+.sectionContainer {
+  flex-direction: column;
+}
+
+.aboutWrapper {
+  display: flex;
+  justify-content: flex-start;
+  & > div:not(:last-child) {
+    margin-right: 80px;
+  }
+}
+
+.aboutCardContainer {
+  max-width: 470px;
+  & > span {
+    display: flex;
+    justify-content: flex-start;
+    text-align: left;
+  }
+}
+
+.titleContainer {
+  margin-bottom: 22px;
+  display: flex;
+  & > img {
+    margin-right: 20px;
+  }
+  & > span {
+    text-align: left;
+    width: 70px;
+  }
+}
